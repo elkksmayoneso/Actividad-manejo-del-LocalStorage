@@ -2,7 +2,7 @@ import ClienteModelo from "./cliente_modelo.js";
 import Api_modelo from "./Api_modelo.js";
 
 const boton_registrar = document.getElementById("boton_registrar");
-
+const mensaje = document.getElementById("mensaje");
 const api = new Api_modelo();
 
 boton_registrar.addEventListener("click", () => {
