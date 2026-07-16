@@ -12,7 +12,7 @@ boton_registrar.addEventListener("click", () => {
 
     const cliente = new ClienteModelo(nombre,apellido,rol);
 
-    if (cliente.validar_nombre == true){
+    if (cliente.validar_nombre() == true){
         api.guardar_cliente("cliente", cliente);
         api.imprimir_cliente();
     }else{

@@ -26,11 +26,11 @@ export default class ClienteModelo {
 
         validar_nombre(){
             if (this.nombre.length > 3) {
-                return true
+                return true;
             }
             else{
-                return false
-            }
+                return false;
         }
 
+    }
 }
