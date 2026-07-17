@@ -12,9 +12,11 @@ boton_registrar.addEventListener("click", () => {
 
     const cliente = new ClienteModelo(nombre,apellido,rol);
 
+    
     if (cliente.validar_nombre()){
         api.guardar_cliente("cliente", cliente);
         api.imprimir_cliente();
+        mensaje.textContent = "";
     }else{
         mensaje.textContent = "Nombre inválido: debe tener más de 3 caracteres.";
     }
