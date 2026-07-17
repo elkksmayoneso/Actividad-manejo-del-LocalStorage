@@ -14,9 +14,16 @@ boton_registrar.addEventListener("click", () => {
 
     
     if (cliente.validar_nombre()){
-        api.guardar_cliente("cliente", cliente);
-        api.imprimir_cliente();
-        mensaje.textContent = "";
+
+        const registrado = api.guardar_cliente("cliente", cliente);
+
+        if (registrado){
+            api.guardar_cliente("cliente", cliente);
+            api.imprimir_cliente();
+            mensaje.textContent = "Nuevo cliente registrado";
+        }else{
+            mensaje.textContent = "El cliente ya existe";
+        }
     }else{
         mensaje.textContent = "Nombre inválido: debe tener más de 3 caracteres.";
     }
