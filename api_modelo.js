@@ -20,6 +20,7 @@ export default class Api_modelo{
             localStorage.setItem(this.info_key, JSON.stringify(JSON.parse(localStorage.getItem(this.info_key)).concat(obj_cliente)));
             return true
         }else{
+            //quiero queque
             return false
         }
     }
